@@ -1,0 +1,16 @@
+StudentID,Name,Grade,Class,Region,Score,Submission Status,Date
+1,Alice,10,A,North,85,Submitted,2025-08-04 16:24:53.625420
+2,Bob,11,B,South,92,Submitted,2025-08-03 16:24:53.625442
+3,Charlie,10,A,East,78,Missing,2025-08-02 16:24:53.625444
+4,David,12,C,West,95,Submitted,2025-08-01 16:24:53.625444
+5,Eve,11,B,North,88,Submitted,2025-07-31 16:24:53.625445
+6,Frank,10,C,South,76,Missing,2025-07-30 16:24:53.625446
+7,Grace,12,A,East,90,Submitted,2025-07-29 16:24:53.625447
+8,Heidi,11,C,West,81,Submitted,2025-07-28 16:24:53.625447
+9,Ivan,10,B,North,89,Submitted,2025-07-27 16:24:53.625448
+10,Judy,12,A,South,93,Submitted,2025-07-26 16:24:53.625448
+11,Mallory,10,A,East,77,Missing,2025-07-25 16:24:53.625449
+12,Trent,11,B,West,84,Submitted,2025-07-24 16:24:53.625450
+13,Walter,12,C,North,91,Submitted,2025-07-23 16:24:53.625450
+14,Wendy,11,C,South,86,Submitted,2025-07-22 16:24:53.625451
+15,Peggy,10,B,East,80,Submitted,2025-07-21 16:24:53.625451

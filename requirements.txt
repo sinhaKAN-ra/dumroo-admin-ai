@@ -1,0 +1,10 @@
+pandas>=2.0.0
+openai>=1.0.0
+python-dotenv>=1.0.0
+# Use specific versions that are known to work together
+langchain==0.0.340
+langchain-community==0.0.16
+python-dateutil>=2.8.2
+streamlit>=1.25.0
+plotly>=5.15.0
+streamlit-chat>=0.1.1
